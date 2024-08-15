@@ -2,8 +2,8 @@ Talks and events from the Turing's [Entrepreneurship Interest Group](https://www
 
 | Month     | Date  | Speaker | Room | Zoom | Event details |                                                                         
 | --------: | ----: | ------- | ---- | ---- | ------------- | 
-| July          |  10     |   Layla Hosseini-Gerami (Chief Data Science Officer, Ignota Labs)  |  | https://hackmd.io/@jending12/BkQUIl3vA |
-| August          |   8    |   Natasha Takhar (Global Talent Engagement Lead at Tech Nation)   |  | https://hackmd.io/@jending12/ryjfYh_t0 |
+| July          |  10     |   Layla Hosseini-Gerami (Chief Data Science Officer, Ignota Labs)  | X | https://hackmd.io/@jending12/BkQUIl3vA |
+| August          |   8    |   Natasha Takhar (Global Talent Engagement Lead at Tech Nation)   | X | https://hackmd.io/@jending12/ryjfYh_t0 |
 | September | 19    | Udai Dhamija (Founder, Oxbridge-AI)| Jack Good | [link](https://turing-uk.zoom.us/j/99191649667?pwd=opxm55MBtuZRvMsiwOaxFkkAF010OO.1&from=addon) | Oxbridge-AIx |
 |           | 23    | ARIA    | Enigma | [link](https://turing-uk.zoom.us/j/97392136353?pwd=SzJwRmQzVGU5THNQUEZwVnArV0RMQT09&from=addon) | |
 | October   |       |         |  |  |
