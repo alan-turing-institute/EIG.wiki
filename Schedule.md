@@ -6,5 +6,5 @@ Talks and events from the Turing's [Entrepreneurship Interest Group](https://www
 | August          |   8    |   Natasha Takhar (Global Talent Engagement Lead at Tech Nation)   | Mary Shelley |   |https://hackmd.io/@jending12/ryjfYh_t0 |
 | September | 19    | Udai Dhamija (Founder, Oxbridge-AI)| Jack Good | [link](https://turing-uk.zoom.us/j/99191649667?pwd=opxm55MBtuZRvMsiwOaxFkkAF010OO.1&from=addon) | Oxbridge-AIx |
 |           | 23    | ARIA    | Enigma | [link](https://turing-uk.zoom.us/j/97392136353?pwd=SzJwRmQzVGU5THNQUEZwVnArV0RMQT09&from=addon) | |
-| October   |       |         |  |  |
+| October   | tbc      |   Jonathon Holtby (CEO, Flex)      |  |  |
 |           |       |         |  |  |
