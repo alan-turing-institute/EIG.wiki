@@ -7,4 +7,4 @@ Talks and events from the Turing's [Entrepreneurship Interest Group](https://www
 | September | 19    | Udai Dhamija (Founder, Oxbridge-AI)| Jack Good | [link](https://turing-uk.zoom.us/j/99191649667?pwd=opxm55MBtuZRvMsiwOaxFkkAF010OO.1&from=addon) | Oxbridge-AIx |
 |           | 23    | ARIA    | Enigma | [link](https://turing-uk.zoom.us/j/97392136353?pwd=SzJwRmQzVGU5THNQUEZwVnArV0RMQT09&from=addon) | |
 | October   | 16      |   Jonathon Holtby (CEO, Flex)      | David Blackwell | https://turing-uk.zoom.us/j/93169703524?pwd=ZxlYN321jrKxeZlUqDXf4s6py5hCBi.1 |
-|           |       |         |  |  |
+|    November       |  28     |    Professor Adam Sobey (Non-exec director, Theyr and AQ Live)     | Joan Clarke | [link](https://turing-uk.zoom.us/j/99164076309?pwd=OR6NyMUma3MgyagpAfq745q5eNCH8a.1&from=addon) |
