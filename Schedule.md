@@ -3,7 +3,7 @@ Talks and events from the Turing's [Entrepreneurship Interest Group](https://www
 # 2025
 | Month     | Date  | Speaker | Room | Zoom | Event details |                                                                         
 | --------: | ----: | ------- | ---- | ---- | ------------- | 
-| February  |  7     |   Adam Flanagan (Associate, Creator Fund)  | Florence Nightingale |  [link](https://turing-uk.zoom.us/j/97845870711?pwd=l73yQAk85qjCsbbvcDkN3CBDqhdLNM.1&from=addon) | |
+| February  |  7     |   Adam Flanagan (Associate, Creator Fund)  | Florence Nightingale |  [link](https://turing-uk.zoom.us/j/97845870711?pwd=l73yQAk85qjCsbbvcDkN3CBDqhdLNM.1&from=addon) |https://hackmd.io/@edchalstrey/S1zawCDwkx |
 | February          |  27  |   Thane Campbell (founding Dean, [Venture Science Doctorate](https://deepscienceventures.com/venture-science-doctorate))   | Mary Shelley |   ||
 
 # 2024
