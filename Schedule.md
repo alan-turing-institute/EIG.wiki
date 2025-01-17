@@ -1,5 +1,12 @@
 Talks and events from the Turing's [Entrepreneurship Interest Group](https://www.turing.ac.uk/research/interest-groups/entrepreneurship). Sign up to the mailing list [here](https://forms.office.com/pages/responsepage.aspx?id=p_SVQ1XklU-Knx-672OE-WuwtyFX6jVArLXDXNzsGBJUQ0pOWDFRQ0dPNThGVTY2M1BRUVhWWDkyUS4u).
 
+# 2025
+| Month     | Date  | Speaker | Room | Zoom | Event details |                                                                         
+| --------: | ----: | ------- | ---- | ---- | ------------- | 
+| January/February  |  tbc     |   Adam Flanagan (, Creator Fund)  |tbc |   | |
+| February          |  27  |   Thane Campbell (founding Dean, [Venture Science Doctorate](https://deepscienceventures.com/venture-science-doctorate))   | Mary Shelley |   ||
+
+# 2024
 | Month     | Date  | Speaker | Room | Zoom | Event details |                                                                         
 | --------: | ----: | ------- | ---- | ---- | ------------- | 
 | July          |  10     |   Layla Hosseini-Gerami (Chief Data Science Officer, Ignota Labs)  | Mary Shelley |   | https://hackmd.io/@jending12/BkQUIl3vA |
